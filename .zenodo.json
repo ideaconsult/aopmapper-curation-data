@@ -1,16 +1,16 @@
 {
-  "title": "AOPMapper-curation-data: trust-aware AI-assisted extraction of Key Event Components and assay metadata from AOP-Wiki",
+  "title": "AOPMapper-curation data: KEC and assay extraction results for the AOP-Wiki 2026-04-01 and 2026-07-01 releases",
   "version": "v1.0.0",
-  "license": "AGPL-3.0-or-later",
+  "license": "CC-BY-4.0",
   "upload_type": "dataset",
   "language": "eng",
-  "keywords": ["adverse outcome pathways", "AOP-Wiki", "key event components", "assay metadata", "Methods2AOP", "LLM extraction", "FAIR data"],
+  "keywords": ["adverse outcome pathways", "AOP-Wiki", "key event components", "assay metadata", "Methods2AOP", "FAIR data"],
   "creators": [
     {"orcid": "0000-0002-4322-6179", "name": "Jeliazkova, Nina", "affiliation": "Ideaconsult Ltd., Sofia, Bulgaria"},
     {"orcid": "0000-0002-3435-7775", "name": "Nymark, Penny", "affiliation": "Institute of Environmental Medicine, Karolinska Institutet, Stockholm, Sweden"},
     {"orcid": "0000-0002-1520-5995", "name": "Jeliazkov, Vedrin", "affiliation": "Ideaconsult Ltd., Sofia, Bulgaria"}
   ],
   "related_identifiers": [
-    {"relation": "isSupplementTo", "identifier": "10.5281/zenodo.23554426", "resource_type": "dataset"}
+    {"relation": "isPartOf", "identifier": "10.5281/zenodo.23554426", "resource_type": "dataset"}
   ]
 }
