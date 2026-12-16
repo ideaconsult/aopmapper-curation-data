@@ -1,8 +1,8 @@
 {
-  "title": "AOPMapper-curation: trust-aware AI-assisted extraction of Key Event Components and assay metadata from AOP-Wiki",
+  "title": "AOPMapper-curation-data: trust-aware AI-assisted extraction of Key Event Components and assay metadata from AOP-Wiki",
   "version": "v1.0.0",
   "license": "AGPL-3.0-or-later",
-  "upload_type": "software",
+  "upload_type": "dataset",
   "language": "eng",
   "keywords": ["adverse outcome pathways", "AOP-Wiki", "key event components", "assay metadata", "Methods2AOP", "LLM extraction", "FAIR data"],
   "creators": [
